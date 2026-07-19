@@ -1,6 +1,6 @@
 # Portfolio ship — locked decisions (Phase 0)
 
-**Status:** Phase 3 complete · next = Phase 4 (GitHub)
+**Status:** Phase 4 complete · next = Phase 5 (Hostinger — Owner)
 
 Do not re-litigate Phase 0 without an explicit owner change.
 
@@ -48,7 +48,7 @@ Do not re-litigate Phase 0 without an explicit owner change.
    - Live: `./projects/atlas-ops/` · GitHub: `https://github.com/msreeves/atlas-ops`  
    - Atlas Briefing demoted to non-lead
 3. [x] Phase 3 — Favicon, demo disclaimer, version `1.0.0`
-4. [ ] Phase 4 — Create/push public GitHub repo + README + `code_url`
+4. [x] Phase 4 — Create/push public GitHub repo + README + `code_url`
 5. [ ] Phase 5 — Hostinger production (Owner-complete)
 
 ## Explicitly out of scope
